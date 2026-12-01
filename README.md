@@ -31,3 +31,12 @@ memainkan/menghentikan lagu. Fail hanya dimuat turun bila mula dimainkan.
 
 Untuk bina semula: potong satu pusingan (`ffmpeg -ss 23.70 -t 7.62 -i lagu.m4a -ar 48000 -ac 2 seg.wav`), ulang 16 kali
 dengan sambungan setiap 7.575 saat, kemudian `ffmpeg -i loop.wav -c:a libmp3lame -b:a 96k assets/chorus.mp3`.
+
+## SEO, Bing & GEO
+- `sitemap.xml` — sitemap (laman utama + gambar). Kemas kini `<lastmod>` bila kandungan berubah.
+- `robots.txt` — benarkan semua enjin carian & bot AI, tunjuk ke sitemap.
+- `llms.txt` — ringkasan perniagaan untuk enjin jawapan AI (ChatGPT, Claude, Perplexity). Kemas kini bila harga berubah.
+- `b2d3766246bdbc5d974b8f17a22fb11e.txt` — kunci IndexNow (Bing). Jangan padam. Selepas kemas kini laman, buka:
+  `https://www.bing.com/indexnow?url=https://sohho.my/&key=b2d3766246bdbc5d974b8f17a22fb11e`
+- Dalam `index.html`: meta SEO, geo-tag (`geo.position` anggaran — ganti dengan koordinat tepat dari Google Maps),
+  dan JSON-LD (`LocalBusiness` + harga, `FAQPage`). Soalan lazim dalam JSON-LD mesti sama dengan bahagian `id="soalan"`.
