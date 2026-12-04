@@ -40,3 +40,11 @@ dengan sambungan setiap 7.575 saat, kemudian `ffmpeg -i loop.wav -c:a libmp3lame
   `https://www.bing.com/indexnow?url=https://sohho.my/&key=b2d3766246bdbc5d974b8f17a22fb11e`
 - Dalam `index.html`: meta SEO, geo-tag (`geo.position` anggaran — ganti dengan koordinat tepat dari Google Maps),
   dan JSON-LD (`LocalBusiness` + harga, `FAQPage`). Soalan lazim dalam JSON-LD mesti sama dengan bahagian `id="soalan"`.
+
+## Blog
+- `blog/index.html` — senarai artikel; setiap artikel dalam folder sendiri (`blog/<slug>/index.html`), gaya dikongsi dalam
+  `assets/blog.css`.
+- Artikel baharu: salin satu folder artikel, tukar kandungan, `<title>`, meta description, canonical dan JSON-LD
+  (`BlogPosting`), kemudian tambah kad di `blog/index.html`, URL di `sitemap.xml`, pautan di `llms.txt` dan footer laman
+  utama (bahagian "Panduan").
+- Harga dalam artikel mesti sama dengan bahagian `id="harga"` di laman utama.
